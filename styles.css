@@ -1,0 +1,268 @@
+/* Color Palette */
+
+:root {
+    --cream: #f5f1e8;
+    --dark-text: #2b2621;
+    --accent: #8b7355;
+    --light-accent: #c4b5a0;
+    --border: #d4c9bb;
+}
+
+
+/* Reset and Base Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Karla', sans-serif;
+    background-color: var(--cream);
+    color: var(--dark-text);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Navigation */
+
+nav {
+    padding: 2rem 2rem 1rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-content {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    font-family: 'Karla', sans-serif;
+    font-size: 0.95rem;
+    color: var(--dark-text);
+    text-decoration: none;
+    position: relative;
+    font-weight: 400;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+nav a.nav-current {
+    font-weight: 600;
+}
+
+
+/* Main Content */
+
+main {
+    flex: 1;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    width: 100%;
+}
+
+
+/* Typography */
+
+h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 3rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+
+/* Home Page */
+
+.hero {
+    margin-bottom: 2rem;
+}
+
+.major {
+    font-size: 1.1rem;
+    color: var(--accent);
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.bio {
+    margin-top: 2rem;
+    line-height: 1.8;
+}
+
+.bio p {
+    margin-bottom: 1.5rem;
+}
+
+
+/* Star Divider */
+
+.star-divider {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--accent);
+    margin: 3rem 0;
+}
+
+
+/* Course Page */
+
+.course-description {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-left: 2px solid var(--light-accent);
+    line-height: 1.8;
+}
+
+.assignments {
+    margin-top: 2rem;
+}
+
+.assignments h2 {
+    margin-bottom: 1.5rem;
+}
+
+.assignment-button {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    background-color: var(--dark-text);
+    color: var(--cream);
+    text-decoration: none;
+    font-family: 'Karla', sans-serif;
+    font-size: 0.95rem;
+    border: 2px solid var(--dark-text);
+    transition: all 0.3s;
+}
+
+.assignment-button:hover {
+    background-color: transparent;
+    color: var(--dark-text);
+}
+
+
+/* Assignment Page */
+
+.timeline-container {
+    margin-bottom: 3rem;
+    width: 100%;
+    min-height: 500px;
+}
+
+.timeline-container iframe {
+    border: 3px dotted var(--border);
+    display: block;
+}
+
+.embed-placeholder {
+    background-color: #fff;
+    border: 2px dashed var(--border);
+    padding: 4rem 2rem;
+    text-align: center;
+    color: var(--accent);
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.small-text {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+.reflection {
+    margin-top: 2rem;
+}
+
+.blog-post {
+    line-height: 1.8;
+}
+
+.blog-post p {
+    margin-bottom: 1.5rem;
+}
+
+.blog-post ul {
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.blog-post li {
+    margin-bottom: 0.5rem;
+}
+
+.works-cited-link {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.works-cited-link a {
+    color: var(--dark-text);
+    text-decoration: none;
+    padding: 0.75rem 2rem;
+    background-color: var(--dark-text);
+    color: var(--cream);
+    display: inline-block;
+    border: 2px solid var(--dark-text);
+    transition: all 0.3s;
+}
+
+.works-cited-link a:hover {
+    background-color: transparent;
+    color: var(--dark-text);
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--accent);
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+    nav,
+    main {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+    .nav-content {
+        gap: 1.5rem;
+    }
+}
